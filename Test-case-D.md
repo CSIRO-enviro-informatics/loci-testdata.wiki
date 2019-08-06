@@ -67,20 +67,27 @@ SA1 =  10102100701, 10102100702...
 
 
 ### Test D-ASGS-2-ACT-2. 
+
 SA1 ← SA3	
+
 SA3 = 80105 (North Canberra)	
 
 ![](https://github.com/CSIRO-enviro-informatics/loci-testdata/blob/master/img/test-case-D-ASGS-2-ACT-2.png)
 
 ### Test D-ASGS-2-ACT-3. 
+
 SA1 ← SA4	
+
 SA4 = 801 (Australian Capital Territory)	
 
 ![](https://github.com/CSIRO-enviro-informatics/loci-testdata/blob/master/img/test-case-D-ASGS-2-ACT-3.png)
 
 ### Test D-ASGS-2-ACT-4. 
+
 SA1 ← STE	
+
 STE = 8 (Australian Capital Territory)	
+
 same image as above
 
 
