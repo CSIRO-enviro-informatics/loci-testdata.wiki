@@ -162,7 +162,7 @@ CC <- RR
 
 ### Test D-GF-1-1. CC <- RR
 
-See https://github.com/CSIRO-enviro-informatics/loci-testdata/blob/master/test-case-d/Test%20D-GF-1-1.csv
+See https://github.com/CSIRO-enviro-informatics/loci-testdata/blob/master/test-case-d/Test-D-GF-1-1.csv
 
 RR = 9400357 (COOPER CREEK-BULLOO RIVER)	
 
