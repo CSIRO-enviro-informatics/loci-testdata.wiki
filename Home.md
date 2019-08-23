@@ -22,9 +22,9 @@ This tests the sfContain statements in the Graph cache are consistent and align 
 
 https://github.com/CSIRO-enviro-informatics/loci-testdata/wiki/Test-case-B
 
-### Test case C. Polygons overlapping with each other (GFCC and ASGS MB)
+### Test case C. Features overlapping with each other (GFCC and ASGS MB)
 
-This tests cases where the statements about Polygons in the Graph cache overlap for ASGS Mesh Blocks and Geofabric Contracted Catchments. Test instances currently use Geofabric v2.1 and ASGS 2016.
+This tests cases where the statements about Features in the Graph cache overlap for (i) ASGS Mesh Blocks and (ii) Geofabric Contracted Catchments. Test instances currently use Geofabric v2.1 and ASGS 2016.
 
 See https://github.com/CSIRO-enviro-informatics/loci-testdata/wiki/Test-case-C
 
