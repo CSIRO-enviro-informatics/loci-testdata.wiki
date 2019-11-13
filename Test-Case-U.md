@@ -1,0 +1,7 @@
+# U-Shaped Queries
+
+## Test 1
+
+Input: http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel2/308041528
+
+![Test-1 ushape](https://github.com/CSIRO-enviro-informatics/loci-testdata/blob/master/img/u-shaped-query-1.PNG)
