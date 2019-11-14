@@ -1,3 +1,10 @@
+Test Case U enumerates some test cases for the U-shaped queries we're expecting to support in Loc-I.
+
+U-shaped queries takes an input spatial feature, e.g. ASGS 2016 SA2 feature, and an expected output spatial feature type, e.g. Geofabric v2.1.1 RiverRegion. The result of the query should be a set of relevant Geofabric v2.1.1 RiverRegion features that have been determined via this U-shaped process:
+1. Match the foundational units of the input geography (e.g. ASGS 2016 Meshblocks) from the input spatial feature 
+2. Crosswalk all matching foundational units of input geography  to find overlapping foundational units of the output geography (e.g. Geofabric ContractedCatchment) using an appropriate linkset (e.g. mb2gf), 
+3. Iterate all matching foundational units of output geography and traverse up the topology to the relevant Geofabric v2.1.1 RiverRegion features
+
 # U-Shaped Queries
 
 ## Test 1
